@@ -3,7 +3,10 @@
 **DeepSeek Single API Multi-Role Werewolf Simulator**  
 **DeepSeek 单 API 多角色狼人杀模拟器**
 
----
+---<img width="2556" height="1150" alt="759a94e87eb400384c80756db34c5d94" src="https://github.com/user-attachments/assets/94e4255e-db4c-480a-9b8d-7b71a9e2e9ba" /><img width="2550" height="1153" alt="2421f032d1154afa181cfa86fc1ca899" src="https://github.com/user-attachments/assets/92732605-ff78-4b8d-9216-013a771a5d5e" /><img width="1563" height="1067" alt="5dfa6376ef30ae92c77a3b16145bf2d4" src="https://github.com/user-attachments/assets/51dbd1e4-1f41-43aa-b05e-187654049501" />
+
+
+
 
 ## 📖 About / 关于
 
